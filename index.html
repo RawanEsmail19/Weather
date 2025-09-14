@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    </head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    <a class="navbar-brand d-flex position-relative " href="#">
+        <img src="imgs/logo.png" alt="logo">
+        <div class="small position-absolute">
+            <h1>Weather</h1>
+            <small>tagline goes here</small>
+        </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="ul-parent collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mb-2 mb-lg-0 ">
+        
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">News</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Live cameras</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Photos</a>
+        </li>
+ 
+         <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+       
+      </ul>
+   
+    </div>
+  </div>
+</nav>
+<section class="f-s">
+    <div class="container">
+        <div class="content">
+            <div class="form position-relative">
+                <input type="text" class="form-control py-3" placeholder="Find your location..." id="searchInput">
+                <button type="button" class="btn position-absolute sea">Find</button>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="s-s">
+   <div class="data">
+      <div class="container">
+        <div class="forcast-container"> 
+          <div class="row" id="row">
+               
+            </div>
+      </div>
+      </div>
+   </div>
+</div>
+ 
+<footer>
+      <div class="container">
+        <div class="endsection">
+            <div class="row position-relative g-5">
+                <div class="col-md-8">
+                  <div class="form position-relative">
+                    <input type="text" class="form-control py-3 sub" placeholder="Enter your email to subscript..." id="searchInput">
+                    <button type="button" class="btn position-absolute sea">Find</button>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="icons position-absolute d-flex">
+                        <div class="icon">
+                            <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                        </div>
+                        <div class="icon">
+                            <a href=""><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                        <div class="icon">
+                            <a href=""><i class="fa-brands fa-google-plus-g"></i></a>
+                        </div>
+                        <div class="icon">
+                              <a href=""><i class="fa-brands fa-pinterest-p"></i></a>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            <p class="text-white-50 mt-3 mb-0">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+        </div>
+    </footer>
+ 
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

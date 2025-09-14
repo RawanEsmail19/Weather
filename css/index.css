@@ -1,0 +1,208 @@
+*,*::after,*::before{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", "Open Sans", sans-serif;
+    background-color: #1E202B !important;
+    color: #bfc1c8;
+  
+}
+nav{
+    padding-block: 50px !important;
+}
+.container .navbar-brand{
+    margin-left: 40px;
+}
+.small h1{
+  font-weight: 700;
+  font-size: 16px;
+  color:white;
+}
+small{
+  font-size: 15px;
+  color:#bfc1c8;
+}
+.small{
+    top:5px;
+    left:80px;
+    line-height: 3px;
+}
+.nav-item a{
+    color:white !important;
+    font-size: 14px;
+    font-weight: 400;
+}
+ 
+.ul-parent{
+    margin-right:40px ;
+    display: flex;
+    justify-content: end;
+}
+.nav-link{
+     padding:4px 25px !important;
+     margin-right: 5px;
+     border:2px solid transparent;
+     border-radius: 30px;
+}
+.nav-link.active{
+    border:2px solid #009ad8;
+    border-radius: 30px;
+    color: #009ad8 !important;
+}
+.navbar-toggler{
+    border:none;
+}
+.nav-link:not(.nav-link.active):hover , .navbar-toggler:hover{
+    border-color: #009ad8;
+    color: #009ad8 !important;
+    transition: border-color 0.3s ease-in-out , color 0.3s ease-in-out;
+}
+
+.content{
+    width: 90%;
+     margin: auto;
+}
+.form{
+    padding-top: 20px;
+}
+.form input,.form input:focus{
+    background-color: #1E202B;
+    border-color: #1E202B;
+    border-radius: 30px;
+    margin-top: 50px;
+    color:white;
+}
+.form input:focus{
+    box-shadow: none;
+}
+input::placeholder{
+    padding-left: 15px;
+    font-size:14px;
+}
+.f-s{
+    background-image: url(../imgs/banner.png);
+    background-size: cover;
+    height: 50vh;
+}
+.btn{
+    background-color: #009ad8;
+    border-radius: 35px;
+    padding: 12px 35px;
+    color: white;
+    bottom:4px;
+    right:4px;  
+}
+.btn:hover{
+    color:white;
+}
+.data{
+    margin-top:-150px;
+    margin-bottom: 50px;
+}
+.forcast-container{
+    width: 90%;
+      margin: auto;
+}
+ 
+.form input.sub,.form input.sub:focus{
+    background-color: #1E202B;
+    border-color: #1E202B;
+    border-radius: 30px;
+    margin-top: 50px;
+}
+.today .forcast-content,.secondday .forcast-content, .thirdday .forcast-content{
+    height: 375px !important;
+}
+.forcast-header{
+    padding: 10px;
+    text-align: center;
+    font-weight: 400;
+}
+.today .forcast-header{
+    background: #2D303D;
+    border-top-left-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.secondday .forcast-header{
+    background-color: #222530;
+}
+.secondday .forcast-content{
+   background-color: #262936;
+    text-align: center;
+    padding:50px 20px 10px 20px;
+}
+.secondday .forcast-content .forcast-icon ,.thirdday .forcast-content .forcast-icon{
+    margin-bottom: 20px;
+}
+.secondday .forcast-content .custom ,.thirdday .forcast-content .custom{
+    margin-block: 20px;
+}
+.secondday .forcast-content .degree ,.thirdday .forcast-content .degree{
+    font-size:24px;
+    font-weight: 700;
+}
+.secondday .forcast-content small,.thirdday .forcast-content small{
+    font-size: 16px;
+    font-weight: 300;
+}
+.s-s{
+    color: white;
+}
+.today .forcast-content{
+    background-color: #323544;
+    border-bottom-left-radius: 20px;
+    text-align: start;
+    padding: 30px 20px;
+}
+.today .forcast-content .location{
+    font-size: 1.2857142857em;
+    font-weight: 400;
+}
+.today .forcast-content .degree .num {
+    font-size: 90px; 
+    color: white;
+    font-weight: 700;
+}
+.custom {
+    color: #009ad8;
+    margin: 20px 0;
+}
+.today span {
+    margin-right: 20px;
+}
+.thirdday .forcast-header{
+     background: #2D303D;
+    border-top-right-radius: 20px;
+}
+ .thirdday .forcast-content{
+    background-color: #323544;
+    border-bottom-right-radius: 20px;
+    text-align: center;
+    padding:50px 20px 10px 20px;
+}
+footer{
+    padding-block: 50px;
+    background-color: #262936;
+}
+footer .icons{
+    top:65%;
+
+}
+.icons .icon{
+    background-color: #1E202B;
+    width:40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 10px;
+    margin-right: 10px;
+}
+.icons .icon a i{
+    text-align: center;
+    font-size: larger;
+}
+.endsection{
+    padding-inline: 60px;
+}
